@@ -1,0 +1,126 @@
+ /* 
+ ---------- TYPOGRAPHY ----------
+
+ FONT SIZES
+ 12px / 16px / 18px / 20px / 24px / 32px / 40px / 48px / 64px
+
+ FONT WEIGHTS
+ 400 / 700
+
+ LINE HEIGHTS
+ 1.2 / 1.5
+
+ LETTER SPACING
+ 0 / -2px
+
+ FONT FAMILY
+ Poppinns
+
+ 
+ ---------- COLORS ----------
+
+ PRIMARY
+ BASE: #339af0 (Sky Blue)
+ TINT: #d0ebff (Artic)
+ SHADE: #1c7ed6 (Deep Sea)
+
+ SECONDARY
+ BASE: #9775fa (Lavender)
+ TINT: #e5dbff (Moonlight Aris)
+ SHADE: #7048e8 (Velvet Night)
+
+ TERTIARY
+ BASE: ff922b (Pumpkin)
+ TINT: ffe8cc (Dawn)
+ SHADE: #f76707 (Lava)
+
+ GREY
+ BASE: #495057 (Slate)
+ TINT: #f1f3f5 (Pebble)
+ SHADE: #212529 (Graphite)
+
+ */
+ 
+ 
+ 
+ 
+ h1, h2, h3, h4, h5 {
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -2px;
+    font-family: poppins, sans-serif;
+    color: #212529;
+ }
+ 
+ h1 {
+    text-align: center;
+    font-size: 64px;
+ }
+
+ h2 {
+    text-align: center;
+    font-size: 48px;
+ }
+
+ h3 {
+    font-size: 40px;
+ }
+
+ h4 {
+      font-size: 32px;
+ }
+
+ h5 {
+      font-size: 24px;
+ }
+
+ p, a, .small-text {
+    font-weight: 400;
+    line-height: 1.5;
+    font-family: poppins, sans-serif;
+    color: #495057;
+ }
+ p {
+    font-size: 20px;
+ }
+
+ a {
+    text-decoration: none;
+    font-size: 16px;
+ }
+
+ ul {
+    list-style: none;
+    }
+
+.small-text {
+   font-size: 12px;
+}
+
+.btn {
+   font-weight: 400;
+   font-size: 16px;
+   font-family: poppins, sans-serif;
+   text-decoration: none;
+}
+
+.btn-primary:link, .btn-primary:visited {
+   color:#339af0;
+}
+
+.btn-primary:hover, .btn-primary:active {
+   color:#1c7ed6;
+}
+
+.btn-secondary:link, .btn-secondary:visited {
+   color:#9775fa;
+}
+
+.btn-secondary:hover, .btn-secondary:active {
+   color:#7048e8;
+}
+
+@media screen and (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
